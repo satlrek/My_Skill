@@ -1,0 +1,4 @@
+interface:
+  display_name: "Script Output Archive"
+  short_description: "Archive every script run with outputs and a run record."
+  default_prompt: "Use $script-output-archive when writing or revising scripts that produce files."
